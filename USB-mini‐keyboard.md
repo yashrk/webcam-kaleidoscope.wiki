@@ -9,3 +9,6 @@
 | Keys line 2        | 54     | 42 | 45 |
 | Keys line 3        |  56    | 41 | 44 |
 | Keys line 4        |  38    | 26 | 31 |
+
+Wheel codes may be switched with a control:
+![IMG20240526173104_BURST000_COVER](https://github.com/yashrk/webcam-kaleidoscope/assets/11539556/1a43733a-6f42-4934-8375-eb7b9cddccd4)
