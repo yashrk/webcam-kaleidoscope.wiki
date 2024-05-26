@@ -7,5 +7,6 @@ Our Kaleidoscope is a short-term hobby project, so it's not intended to be super
 [[Architecture]]
 
 ## Kaleidoscope usage
+[[USB mini‐keyboard]]
 
 ## Hardware (webcams, controls)
