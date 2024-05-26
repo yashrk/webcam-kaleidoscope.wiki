@@ -1,4 +1,4 @@
-![](https://photos.app.goo.gl/rHRvXY1t882gmcQZ7)
+![IMG20240526164916](https://github.com/yashrk/webcam-kaleidoscope/assets/11539556/48d0a3cd-9eb2-4f8f-bce7-f6418e23a9e7)
 # Key Codes
 | Event              |        |    |    |
 |--------------------|--------|----|----|
