@@ -2,9 +2,9 @@
 # Key Codes
 | Event              |             |       |       |
 |--------------------|-------------|-------|-------|
-|Wheel press         | 11(2)/121   | 14(5) | 17(8) |
-|Wheel clockwise     | 12(3)/123   | 15(6) | 18(9) |
-|Wheel anticlockwise | 10(1)/122   | 13(4) | 16(7) |
+|Wheel press         | 11(2) / 121 | 14(5) | 17(8) |
+|Wheel clockwise     | 12(3) / 123 | 15(6) | 18(9) |
+|Wheel anticlockwise | 10(1) / 122 | 13(4) | 16(7) |
 | Keys line 1        | 40(d)       | 43(h) | 46(l) |
 | Keys line 2        | 54(c)       | 42(g) | 45(k) |
 | Keys line 3        | 56(b)       | 41(f) | 44(j) |
